@@ -1,0 +1,9 @@
+# Haystack 2.x — только haystack-ai, не farm-haystack
+# https://docs.haystack.deepset.ai/docs/installation
+haystack-ai>=2.0,<3
+pinecone-haystack
+loguru
+openai
+python-dotenv
+requests
+pyTelegramBotAPI
